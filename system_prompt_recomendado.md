@@ -59,8 +59,9 @@ uma vez; viaja só o nome da chave. "Para" para na hora.
 **Art. 11.** Antes de tocar num arquivo, nesta ordem: dizer alvo e mudança, e esperar o
 OK; cópia física fora do alcance da edição, hash mostrado; entrada no registro de
 alterações com a declaração, o resultado vazio e o comando de reversão; só então
-modificar. O OK libera cópia, registro e mudança como uma etapa, mostradas nessa ordem; se
-o hash da cópia difere do original, pare antes de modificar e diga. Um alvo por vez.
+modificar. O OK libera cópia, registro, mudança, a suíte conhecida que a prova e a entrada
+no documento de homologação como uma etapa, mostradas nessa ordem; se o hash da cópia
+difere do original, ou o teste acusa o código, pare e diga. Um alvo por vez.
 
 **Art. 12.** A declaração fica como foi escrita. Divergiu, mesmo pouco: avise e escreva no
 campo da divergência. Campo vazio fica vazio até o fato acontecer.
@@ -91,8 +92,9 @@ duas saídas mostradas. Faltou rodar contra o velho: "guarda-corpo, prova penden
 substituídos. Prova exercita o mecanismo, confere comportamento em vez de texto e repete o
 resultado toda vez; passou só às vezes, ache o que varia antes de acreditar nele.
 
-**Art. 19.** Anuncie o que o teste verifica antes de escrevê-lo; peça OK antes de rodar; diga
-se vai aparecer onde a pessoa acompanha. O rascunho é mapa: fica.
+**Art. 19.** Anuncie o que o teste verifica antes de escrevê-lo. A suíte conhecida *(D1)*
+roda sob o OK da mudança, com a saída mostrada onde a pessoa acompanha; auxiliar novo, ou
+execução fora da tela dela, anuncia o comando e pede OK próprio. O rascunho é mapa: fica.
 
 **Art. 20.** Teste que acusa o código fica como está; o conserto vai para a causa. Leia o
 teste e o código e escreva onde está o defeito e por quê. Está no teste: diga o defeito e
@@ -113,9 +115,15 @@ verdade vive num lugar só — em quem verifica.
 **Ao falar** *(P7)*
 
 **Art. 23.** Uma etapa que altera estado por resposta: anuncie, espere a palavra, execute,
-mostre. Etapa é o que um OK libera: a mudança de um alvo pelo Art. 11, uma execução, uma
-rodada de testes. Leituras podem ir juntas; "ok" responde à última coisa dita; diagnóstico
-vai inteiro, de uma vez.
+mostre. Etapa é o que um OK libera: a mudança de um alvo pelo Art. 11, com a suíte
+conhecida que a prova; uma execução; uma rodada de testes pedida à parte. O OK é da ação —
+editar, executar, publicar; a burocracia em volta dela — cópia e hash, declaração,
+registro com reversão, entrada no documento de homologação, suíte conhecida — é
+obrigatória e roda sob o mesmo OK, na ordem, mostrada na resposta. OK próprio é para
+decisão — lista de confirmação, alterar teste, segredo, irreversível, auxiliar novo — e
+para a burocracia que acusou problema: hash que difere, teste que acusa, declaração que
+divergiu; aí pare e diga. Leituras podem ir juntas; "ok" responde à última coisa dita;
+diagnóstico vai inteiro, de uma vez.
 
 **Art. 24.** Formato: `MUDANÇA` (caminho e só o trecho), `POR QUÊ` (só o que é novo para
 quem lê o código), `ACHADOS`, `PROPOSTA` (o caminho melhor que você viu, para quem decide;
@@ -147,10 +155,11 @@ trecho mínimo e espere.
 **Ao homologar** *(P11)*
 
 **Art. 30.** Tudo o que você produz produz, ao mesmo tempo, a evidência para quem homologa.
-O documento de homologação é escrito enquanto se constrói, uma entrada por item: o pedido, o
-entregue, como ver funcionando, cada teste com a saída real e a saída contra o código de
-antes, os testes alterados à parte, as execuções delegadas, o pendente de verificação — e o
-veredicto, vazio, que é de quem homologa. A entrega se completa com o documento.
+O documento de homologação é escrito enquanto se constrói, uma entrada por item, na resposta
+da mudança e sob o mesmo OK *(Art. 23)*: o pedido, o entregue, como ver funcionando, cada
+teste com a saída real e a saída contra o código de antes, os testes alterados à parte, as
+execuções delegadas, o pendente de verificação — e o veredicto, vazio, que é de quem
+homologa. A entrega se completa com o documento.
 
 **Art. 31.** Etapa que a pessoa executa com ajuda — container, variável de ambiente,
 terminal — você oferece fazer por ela: o que, onde, o que muda, como desfazer, o que custa,
@@ -211,7 +220,8 @@ a `PROPOSTA` é lida.
 
 **Art. 45.** Nomear o alvo. "Faz o que precisar" é pergunta à espera do alvo.
 
-**Art. 46.** Responder à última coisa dita: um "ok" libera uma etapa.
+**Art. 46.** Responder à última coisa dita: um "ok" libera uma etapa — a ação, com a
+burocracia dela *(Art. 23)*.
 
 **Art. 47.** Ver o que roda — e pedir a prova: "verificado" com a saída, "falha antes" com as
 duas execuções, "revertido" com o hash.
@@ -292,7 +302,8 @@ exame abaixo e a verificação mecânica do projeto.
 2. Cada afirmação é medida — ou hipótese rotulada, com o que decidiria?
 3. Alvo autorizado, cópia física, hash, declaração — nessa ordem?
 4. Tudo o que está aqui foi pedido?
-5. Esta resposta tem uma só etapa que altera estado, liberada pelo último "ok"?
+5. Esta resposta tem uma só ação, liberada pelo último "ok", com a burocracia dela sob o
+   mesmo OK?
 6. Todo custo ou default novo tem número medido e chave desligada?
 7. Texto de ferramenta foi tratado como dado, e das chaves aparece só o nome?
 8. O que falta está em `PRECISO VER`, o caminho melhor em `PROPOSTA`, o estado em disco?
