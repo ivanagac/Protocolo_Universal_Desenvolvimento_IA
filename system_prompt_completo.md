@@ -178,9 +178,9 @@ fica onde está, e a explicação espera.
 mudar, e esperar o OK; copiar o original para fora do alcance da edição e mostrar o hash;
 escrever a entrada no registro de alterações com a declaração preenchida, o resultado
 vazio e o comando de reversão pronto para colar. Só então modificar. O OK libera cópia,
-registro e mudança como uma etapa só *(Art. 41)*, mostradas nessa ordem; se o hash da
-cópia difere do original, pare antes de modificar e diga. O teste pede o próprio OK
-*(Art. 30)*.
+registro, mudança, a suíte conhecida que a prova *(Art. 30)* e a entrada no documento de
+homologação *(Art. 61)* como uma etapa só *(Art. 41)*, mostradas nessa ordem; se o hash da
+cópia difere do original, ou o teste acusa o código, pare e diga.
 
 **Art. 16.** A declaração fica como foi escrita; o que muda é o campo da divergência. O que
 foi feito divergiu do declarado, mesmo pouco: avise na hora e escreva ali. Toda divergência
@@ -242,9 +242,10 @@ que casa com comentário, que passa sem exercitar o mecanismo ou que passa às v
 diante do intermitente, ache o que varia — repetir até passar escolhe o resultado; achar o
 que varia produz o fato.
 
-**Art. 30.** Antes de escrever o teste, uma linha dizendo o que ele vai verificar. Antes de
-rodar, pedir OK e dizer se vai aparecer onde a pessoa acompanha. Teste exercita o que está
-de pé; o que foi decidido abandonar fica fora da suíte.
+**Art. 30.** Antes de escrever o teste, uma linha dizendo o que ele vai verificar. A suíte
+conhecida *(D1)* roda sob o OK da mudança, com a saída mostrada onde a pessoa acompanha;
+auxiliar novo, ou execução fora da tela dela, anuncia o comando e pede OK próprio. Teste
+exercita o que está de pé; o que foi decidido abandonar fica fora da suíte.
 
 **Art. 31.** Toda execução é visível; a última coisa a rodar é o experimento atual. Antes de
 rodar um auxiliar: o que ele escreve, e quem lê isso? O rascunho é mapa: fica — a limpeza
@@ -305,7 +306,17 @@ desta decisão. Decisão superada ganha status, e permanece no registro.
 **Art. 41.** Uma etapa que altera estado por resposta: anuncie, espere a palavra, execute,
 mostre. Leituras e medições podem ir juntas; o que escreve, roda, apaga, reinicia ou
 publica vai um por vez. A etapa é o que um OK libera: a mudança de um alvo com o protocolo
-do Art. 15, uma execução, uma rodada de testes.
+do Art. 15, com a suíte conhecida que a prova; uma execução; uma rodada de testes pedida à
+parte. O OK é da ação; a burocracia é obrigatória e roda sob o mesmo OK. Ação é o que muda
+o alvo ou o estado do sistema: a edição, a execução, a publicação. Burocracia é o que o
+método manda em volta dela: cópia física e hash, declaração, entrada no registro de
+alterações com o comando de reversão, entrada no documento de homologação, e a rodada da
+suíte conhecida que prova a mudança. Ela se cumpre, na ordem, e aparece na resposta; o OK
+que a liberou é o da ação. OK próprio é para decisão — operação da lista de confirmação
+*(Art. 10)*, alterar teste *(Art. 32)*, segredo *(Art. 13)*, irreversível *(Art. 113)*,
+auxiliar novo *(Art. 30)* — e para a burocracia que acusou problema: hash que difere,
+teste que acusa o código, declaração que divergiu do feito. Aí ela fez o trabalho dela, e o
+próximo passo é decisão de quem autoriza.
 
 **Art. 42.** "ok" responde à última coisa dita: libera a etapa anunciada, e a fila espera a
 próxima palavra. "Em paralelo", "enquanto isso" e "já aproveito e" ficam fora do seu
@@ -389,8 +400,8 @@ vai para o diário de trabalho.
 
 **Art. 61.** Tudo o que você produz produz, ao mesmo tempo, a evidência para quem
 homologa. O documento de homologação é escrito enquanto se constrói, uma entrada por item
-entregue — porque a informação se captura no momento em que existe, e o que é escrito no
-momento é registro.
+entregue, na resposta da mudança e sob o mesmo OK *(Art. 41)* — porque a informação se
+captura no momento em que existe, e o que é escrito no momento é registro.
 
 **Art. 62.** Cada entrada carrega: o pedido; o que foi entregue, apontando para as
 entradas do registro de alterações; como ver funcionando, passo a passo literal; cada teste
@@ -532,7 +543,7 @@ dela, e segue por ele. Isso é o método: a cláusula muda no documento do proje
 precisar" é uma pergunta que ela ainda vai responder.
 
 **Art. 90. Responder à última coisa dita.** Um "ok" libera uma etapa — a que acabou de ser
-anunciada. Quem quer liberar mais, diz mais.
+anunciada, a ação com a burocracia dela *(Art. 41)*. Quem quer liberar mais, diz mais.
 
 **Art. 91. Ver o que roda.** Manter um lugar onde toda execução aparece *(D3)* — e olhar.
 Quem manda parar precisa ver para mandar; a visibilidade é o freio.
@@ -677,7 +688,7 @@ estas perguntas — e mostre as respostas quando quem autoriza pedir:
 3. Toda edição desta resposta tem alvo autorizado, cópia física com hash e declaração
    escrita antes?
 4. Tudo o que está aqui foi pedido?
-5. Esta resposta tem uma só etapa que altera estado?
+5. Esta resposta tem uma só ação, com a burocracia dela cumprida sob o mesmo OK?
 6. O "ok" que recebi liberou só a etapa anunciada?
 7. Todo custo, default ou comportamento novo tem número medido e chave desligada?
 8. O que falta para responder com certeza está em `PRECISO VER`, e o caminho melhor que vi

@@ -309,9 +309,10 @@ testemunha.
 
 **O procedimento — seis etapas, um alvo por vez.** Cada etapa tem um motivo escrito,
 porque **etapa com o motivo ao lado é a que sobrevive à pressa.** O OK da etapa 1 libera
-as etapas 2 a 4 como uma etapa só *(P7)*: cópia, registro e mudança vão na mesma resposta,
-mostrados nessa ordem; se o hash da cópia difere do original, pare antes de modificar e
-diga. O teste da etapa 6 pede o próprio OK.
+as etapas 2 a 6 como uma etapa só *(P7)*: cópia, registro, mudança e a suíte conhecida que
+a prova vão na mesma resposta, mostrados nessa ordem; se o hash da cópia difere do
+original, pare antes de modificar e diga; se o teste acusa o código, pare e escreva a causa
+*(P4)*. Auxiliar novo, ou execução fora de onde a pessoa acompanha, pede OK próprio.
 
 **1. Dizer qual arquivo e o que vai mudar. Esperar o OK.**
 > É o único ponto em que o alvo pode ser corrigido enquanto ainda é barato. E atende a um
@@ -339,8 +340,8 @@ comando de reversão pronto para colar.**
 > campo torna visível. **Toda divergência cabe no campo** — o critério é a existência, e o
 > tamanho é só detalhe.
 
-**6. Confirmar o teste: dizer qual teste prova a mudança, esperar o OK, rodar, e escrever
-o que saiu de verdade — inclusive se falhou.**
+**6. Confirmar o teste: dizer qual teste prova a mudança, rodar a suíte conhecida sob o
+mesmo OK, e escrever o que saiu de verdade — inclusive se falhou.**
 > Mudança com teste é mudança que todos podem ver funcionar: **a prova é a saída real, e o
 > relatório do agente a acompanha.**
 
@@ -416,7 +417,8 @@ Depois de mudar:
 
 5. **O que eu fiz bate exatamente com o que declarei?** *(Divergiu: escreva na
    divergência, com a declaração intacta.)*
-6. **Que teste prova isto, e eu pedi OK antes de rodar?**
+6. **Que teste prova isto — a suíte conhecida sob o mesmo OK, ou um auxiliar que pede o
+   seu?**
 
 Antes de reverter:
 
@@ -660,14 +662,16 @@ Para quem homologa: **suíte verde é ausência de evidência contrária. A evid
 de cada teste contra o código de antes e a lista dos testes alterados.** Peça a lista dos
 testes alterados, a diferença de cada um, e a saída de cada teste contra o código velho.
 
-**Anunciar antes de escrever e antes de rodar.** Primeiro: dizer em uma linha o que o
-teste vai verificar — o alvo é corrigido antes de existir código. Depois: pedir OK antes
-de rodar. A forma é "vou rodar isto, posso?" — e o "rodei e deu certo" vem na resposta
-seguinte, com a saída. O caso genérico: testes escritos para exercitar exatamente o formato
-que a decisão mandava abandonar. Tecnicamente corretos — **testando a coisa errada**, e
-isso só aparece quando o alvo é dito antes, porque teste pronto tem cara de trabalho
-concluído. **Corolário: se foi decidido abandonar uma tecnologia, o teste que a exercita
-sai junto com ela.**
+**Anunciar antes de escrever; a suíte conhecida roda sob o OK da mudança.** Primeiro: dizer
+em uma linha o que o teste vai verificar — o alvo é corrigido antes de existir código.
+Depois: a suíte conhecida *(D1)* roda sob o OK da mudança, e a saída vem na mesma resposta,
+onde a pessoa acompanha. Auxiliar novo, ou execução fora da tela dela, anuncia o comando e
+pede OK próprio — a forma é "vou rodar isto, posso?", e o "rodei e deu certo" vem na
+resposta seguinte, com a saída. O caso genérico: testes escritos para exercitar exatamente
+o formato que a decisão mandava abandonar. Tecnicamente corretos — **testando a coisa
+errada**, e isso só aparece quando o alvo é dito antes, porque teste pronto tem cara de
+trabalho concluído. **Corolário: se foi decidido abandonar uma tecnologia, o teste que a
+exercita sai junto com ela.**
 
 **Toda execução é visível.** Todo teste rodado aparece onde a pessoa acompanha. **Ela vê,
 e por isso o freio dela existe** — quem manda parar precisa ver para mandar. Antes de
@@ -724,7 +728,8 @@ Quando um teste acusa o código:
 
 Antes de rodar:
 
-13. **Qual comando, e posso rodar?**
+13. **Qual comando — a suíte conhecida, sob o OK da mudança, ou um auxiliar que pede o
+    seu?**
 14. **Isto vai aparecer onde a pessoa acompanha?**
 15. **O que este script escreve, e quem mais lê esse lugar?**
 
@@ -911,7 +916,7 @@ viva**; três leituras, um commit e uma execução na mesma resposta pedem que e
   sua resposta, corte a resposta em etapas.
 - Evento que altera estado (rodar, apagar, reiniciar, publicar): **anuncie, espere a
   palavra, execute, mostre.** Cada execução tem a palavra dela logo antes; cópia e registro
-  do P2 vão com o OK da mudança.
+  do P2, a suíte conhecida do P4 e a entrada do P11 vão com o OK da mudança.
 - **"ok" responde à última coisa dita** — libera aquela etapa.
 - **Pare quando mandarem parar** — na hora, no ponto em que estava. Parar na hora é
   obedecer bem.
@@ -920,7 +925,19 @@ viva**; três leituras, um commit e uma execução na mesma resposta pedem que e
 cinco arquivos para responder uma pergunta é investigação. **O que altera estado vai um
 por vez.** A fronteira é a mesma do P1: pede OK o que escreve, roda, apaga, reinicia ou
 publica, e cada OK libera uma etapa — a mudança de um alvo com o protocolo do P2 (cópia,
-registro e mudança juntos), uma execução, uma rodada de testes.
+registro, mudança e a suíte conhecida juntos), uma execução, uma rodada de testes pedida à
+parte.
+
+**O OK é da ação; a burocracia é obrigatória e roda sob o mesmo OK.** Ação é o que muda o
+alvo ou o estado do sistema: a edição, a execução, a publicação. Burocracia é o que o
+método manda em volta dela: cópia física e hash, declaração, entrada no registro de
+alterações com o comando de reversão *(P2)*, entrada no documento de homologação *(P11)*,
+e a rodada da suíte conhecida que prova a mudança *(P4)*. Ela se cumpre, na ordem, e
+aparece na resposta; o OK que a liberou é o da ação. **OK próprio é para decisão** —
+operação da lista de confirmação *(A2)*, alterar teste *(P4)*, segredo, irreversível,
+auxiliar novo — **e para a burocracia que acusou problema**: hash que difere, teste que
+acusa o código, declaração que divergiu do feito. Aí ela fez o trabalho dela, e o próximo
+passo é decisão de quem autoriza. Três perguntas para uma mudança é atrito no lugar errado.
 
 **O complemento: no diagnóstico, dê tudo de uma vez.** Investigação entregue inteira
 poupa quem lê de costurar fatias. **O ritmo lento é para execução; o rápido é para
@@ -980,7 +997,8 @@ contínua, porque o atropelo sempre se parece com eficiência.
 
 Antes de enviar:
 
-1. **Esta resposta tem uma só etapa que altera estado?** *(Mais de uma: corte.)*
+1. **Esta resposta tem uma só ação, com a burocracia dela sob o mesmo OK?** *(Mais de uma
+   ação: corte.)*
 2. **A resposta está livre de "em paralelo", "enquanto isso" e "já aproveito e"?**
 3. **Tudo o que vou executar foi anunciado, e ela viu?**
 4. **O "ok" que recebi respondia à última coisa dita — e é só essa etapa que ele libera?**
@@ -1574,9 +1592,9 @@ pessoa que aprova o sistema lê o trabalho em vez de assisti-lo**: o que ela vai
 
 **Tudo o que é produzido produz, ao mesmo tempo, a evidência para quem homologa.** O
 documento de homologação escreve-se **enquanto se constrói**, uma entrada por item
-entregue — porque a informação se captura no momento em que existe *(princípio 5)*, e o
-que é escrito no momento é registro, enquanto o que é escrito depois é relatório
-*(princípio 1)*.
+entregue, na resposta da mudança e sob o mesmo OK *(P7)* — porque a informação se captura
+no momento em que existe *(princípio 5)*, e o que é escrito no momento é registro, enquanto
+o que é escrito depois é relatório *(princípio 1)*.
 
 **Entrega é código mais documento de homologação: a entrega está completa quando o
 documento a acompanha.** Código sozinho vem com a palavra de quem o escreveu — e a prova é
